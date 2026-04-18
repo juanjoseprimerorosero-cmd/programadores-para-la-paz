@@ -1,0 +1,7 @@
+La relación esta en el seguimiento de la verdad. El uso responsable de la información
+hace que lo principal del debate sea real, las herramientas como
+Git dan una estructura técnica para que esa información pueda ser examinada de forma
+colaborativa, y la participación ciudadana es el ejercicio final donde esa
+colaboración se traduce en impacto social. Básicamente, ser un buen ciudadano
+hoy requiere entender que nuestras acciones digitales son como 'commits' en
+el repositorio de la sociedad.
